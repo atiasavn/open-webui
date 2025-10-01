@@ -32,7 +32,7 @@ boto3==1.40.5
 argon2-cffi==25.1.0
 APScheduler==3.10.4
 
-pycrdt==0.12.25
+pycrdt==0.12.36
 
 RestrictedPython==8.0
 
